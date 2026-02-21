@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Login | Cali Dhuux School</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Portal Specific Styles overriden below for simplicity -->
+    <style>
+        body {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-light) 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 1000px;
+            background: var(--white);
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            display: flex;
+            overflow: hidden;
+            animation: slideUpFade 0.8s both;
+        }
+
+        .login-image {
+            flex: 1;
+            background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1000&auto=format&fit=crop') center/cover;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 3rem;
+            color: var(--white);
+        }
+
+        .login-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(11, 37, 69, 0.9) 0%, rgba(11, 37, 69, 0.2) 100%);
+        }
+
+        .login-image-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .login-image h2 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .login-form-wrapper {
+            flex: 1;
+            padding: 4rem 3rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .login-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+            text-decoration: none;
+        }
+
+        .login-logo i {
+            color: var(--secondary-color);
+        }
+
+        .role-tabs {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+            padding-bottom: 1rem;
+        }
+
+        .role-btn {
+            background: none;
+            border: none;
+            font-family: var(--font-display);
+            font-weight: 600;
+            color: var(--text-light);
+            cursor: pointer;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .role-btn.active {
+            background: rgba(247, 160, 40, 0.15);
+            color: var(--secondary-color);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .input-wrapper i {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-light);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.8rem 1rem 0.8rem 2.8rem;
+            border: 1px solid rgba(0, 0, 0, 0.15);
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: var(--transition);
+            background-color: var(--bg-light);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+            background-color: var(--white);
+        }
+
+        .form-options {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .form-options a {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .btn-login {
+            width: 100%;
+            padding: 1rem;
+            font-size: 1.1rem;
+        }
+
+        @media screen and (max-width: 768px) {
+            .login-container {
+                flex-direction: column;
+            }
+
+            .login-image {
+                padding: 2rem;
+                min-height: 250px;
+            }
+
+            .login-form-wrapper {
+                padding: 2.5rem 2rem;
+            }
+
+            .role-tabs {
+                flex-wrap: wrap;
+            }
+
+            .role-btn {
+                flex: 1;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+        <div class="login-image">
+            <div class="login-image-content">
+                <h2>Welcome Back</h2>
+                <p>Log in to access your dashboard, view grades, manage attendance, and stay updated with school
+                    announcements.</p>
+            </div>
+        </div>
+
+        <div class="login-form-wrapper">
+            <a href="index.html" class="login-logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Cali Dhuux School</span>
+            </a>
+
+            <div class="role-tabs">
+                <button class="role-btn active" onclick="setRole('Student', this)">Student</button>
+                <button class="role-btn" onclick="setRole('Parent', this)">Parent</button>
+                <button class="role-btn" onclick="setRole('Teacher', this)">Teacher</button>
+                <button class="role-btn" onclick="setRole('Admin', this)">Admin</button>
+            </div>
+
+            <form action="#" method="GET" onsubmit="event.preventDefault(); handleLogin();">
+                <div class="form-group">
+                    <label class="form-label">User ID / Email</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-user"></i>
+                        <input type="text" id="login-email" class="form-control"
+                            placeholder="Student ID (e.g. CD-2026-001) or 'admin'" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="login-password" class="form-control" placeholder="Any password"
+                            required>
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#">Forgot Password?</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-login">Login to Portal <i
+                        class="fa-solid fa-arrow-right-to-bracket ml-2"></i></button>
+            </form>
+
+            <p style="text-align: center; margin-top: 2rem; font-size: 0.9rem; color: var(--text-light);">
+                Don't have an account? <a href="contact.html"
+                    style="font-weight: 600; color: var(--primary-color);">Contact Administration</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="portal/dataStore.js"></script>
+    <script>
+        let currentRole = 'Student';
+
+        function setRole(role, btn) {
+            document.querySelectorAll('.role-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            currentRole = role;
+        }
+
+        function handleLogin() {
+            const data = getSchoolData();
+            const emailInput = document.getElementById('login-email').value;
+            const passwordInput = document.getElementById('login-password').value; // Ignored for mock
+
+            if (!emailInput) {
+                alert("Please enter your ID or Email.");
+                return;
+            }
+
+            if (currentRole === 'Student' || currentRole === 'Parent') {
+                // Check if student exists in our mock DB
+                const student = data.students.find(s => s.id === emailInput || s.id.toLowerCase() === emailInput.toLowerCase());
+
+                if (student) {
+                    // Set active user session
+                    localStorage.setItem('cali_dhuux_active_user', student.id);
+                    window.location.href = 'portal/dashboard.html';
+                } else {
+                    alert("Student ID not found. Try 'CD-2026-001' or 'CD-2026-042'");
+                }
+            } else if (currentRole === 'Teacher') {
+                // Mock Teacher Authentication
+                if (emailInput === 'teacher' || emailInput.includes('teacher')) {
+                    window.location.href = 'portal/teacher.html';
+                } else {
+                    alert("Teacher account not found. Try 'teacher'");
+                }
+            } else if (currentRole === 'Admin') {
+                // Mock Admin Authentication
+                if (emailInput === 'admin' || emailInput.includes('admin')) {
+                    window.location.href = 'portal/admin.html';
+                } else {
+                    alert("Admin account not found. Try 'admin'");
+                }
+            }
+        }
+    </script>
+</body>
+
+</html>

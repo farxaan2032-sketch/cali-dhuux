@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cali Dhuux School | Excellence in Education</title>
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        
+  <!-- Google Fonts: Outfit for Display, Inter for Body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header id="main-header" class="header">
+    <div class="container navbar">
+      <div class="logo">
+        <a href="index.html">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <span>Cali Dhuux <span class="highlight">School</span></span>
+        </a>
+      </div>
+      
+      <!-- Desktop Navigation -->
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      
+      <!-- CTA & Portals (Desktop) -->
+      <div class="header-actions">
+        <a href="portal.html" class="btn btn-outline" id="portal-btn">
+          <i class="fa-solid fa-user-graduate"></i> Portals
+        </a>
+        <a href="apply.html" class="btn btn-primary">Apply Now</a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="mobile-toggle" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Dropdown -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="academics.html">Academics</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="portal.html">Student & Parent Portals</a>
+    <a href="contact.html">Contact</a>
+    <a href="apply.html" class="btn btn-primary mobile-btn">Apply Now</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- Overlay image and dark gradient overlay are handled in CSS -->
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <div class="hero-text-box glass-panel">
+        <span class="badge">Nurturing Future Leaders</span>
+        <h1 class="hero-title">Welcome to Cali Dhuux School</h1>
+        <p class="hero-subtitle">
+          Empowering students through innovative education, core values, and a commitment to academic excellence. Your child's journey to success begins here.
+        </p>
+        <div class="hero-cta-group">
+          <a href="admissions.html" class="btn btn-primary btn-large">
+            Start Registration <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="about.html" class="btn btn-outline btn-large white">
+            Learn More
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Decorative Shape Divider at the bottom -->
+    <div class="custom-shape-divider-bottom">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,121.5,201.5,114.4,242.08,110.38,282.88,96.53,321.39,56.44Z" class="shape-fill"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Quick Stats / Core Values Section -->
+  <section class="features">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="icon-circle"><i class="fa-solid fa-book-open"></i></div>
+          <h3>Academic Excellence</h3>
+          <p>A rigorous curriculum designed to challenge and inspire students at every level.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-circle"><i class="fa-solid fa-users"></i></div>
+          <h3>Expert Faculty</h3>
+          <p>Learn from highly qualified educators dedicated to shaping the leaders of tomorrow.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-circle"><i class="fa-solid fa-leaf"></i></div>
+          <h3>Holistic Growth</h3>
+          <p>Beyond academics, we focus on character building, arts, and physical education.</p>
+        </div>
+        <div class="feature-card">
+          <div class="icon-circle"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Modern Facilities</h3>
+          <p>State-of-the-art labs, libraries, and an integrated E-Learning platform.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision Section -->
+  <section class="mission-section section-padding">
+    <div class="container">
+      <div class="mission-wrapper">
+        <div class="mission-image">
+          <!-- Placeholder image via Unsplash -->
+          <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Students collaborating">
+          <div class="experience-badge">
+            <span class="number">20+</span>
+            <span class="text">Years of<br>Excellence</span>
+          </div>
+        </div>
+        <div class="mission-content">
+          <h2 class="section-title">Our Tradition of Excellence</h2>
+          <p class="lead">At Cali Dhuux School, we believe that every child has the potential to achieve greatness.</p>
+          
+          <div class="info-block">
+            <div class="info-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <div class="info-text">
+              <h4>Our Mission</h4>
+              <p>To provide a safe, nurturing and engaging environment where students can learn, grow, and develop into responsible global citizens.</p>
+            </div>
+          </div>
+          
+          <div class="info-block">
+            <div class="info-icon"><i class="fa-regular fa-eye"></i></div>
+            <div class="info-text">
+              <h4>Our Vision</h4>
+              <p>To be the premier educational institution recognized for innovation, academic rigor, and producing lifelong learners.</p>
+            </div>
+          </div>
+          
+          <a href="about.html" class="btn btn-outline dark mt-2">Discover Our History</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest News & Events -->
+  <section class="news-events section-padding bg-light">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2 class="section-title">Latest News & Events</h2>
+        <p>Stay updated with what's happening at Cali Dhuux School.</p>
+      </div>
+      
+      <div class="news-grid">
+        <!-- Event Card 1 -->
+        <article class="news-card">
+          <div class="news-img">
+            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Science Fair Event">
+            <div class="date-badge">
+              <span class="day">15</span>
+              <span class="month">Oct</span>
+            </div>
+          </div>
+          <div class="news-content">
+            <span class="category">Academics</span>
+            <h3><a href="#">Annual Science Innovation Fair 2026</a></h3>
+            <p>Students from all grades will present their innovative projects focusing on renewable energy and technology.</p>
+            <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+        
+        <!-- Event Card 2 -->
+        <article class="news-card">
+          <div class="news-img">
+            <img src="https://images.unsplash.com/photo-1571260899304-42507611cb93?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sports Day">
+            <div class="date-badge">
+              <span class="day">22</span>
+              <span class="month">Oct</span>
+            </div>
+          </div>
+          <div class="news-content">
+            <span class="category">Sports</span>
+            <h3><a href="#">Inter-School Athletics Championship</a></h3>
+            <p>Join us to support our athletes as they compete in track and field events against neighboring schools.</p>
+            <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+        
+        <!-- Event Card 3 -->
+        <article class="news-card">
+          <div class="news-img">
+            <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Parent Teacher Meeting">
+            <div class="date-badge">
+              <span class="day">05</span>
+              <span class="month">Nov</span>
+            </div>
+          </div>
+          <div class="news-content">
+            <span class="category">Community</span>
+            <h3><a href="#">Parent-Teacher Conference Week</a></h3>
+            <p>A crucial week for parents to review their child's academic progress with teachers and staff.</p>
+            <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+      
+      <div class="text-center mt-3">
+        <a href="events.html" class="btn btn-primary btn-large">View All Events</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col brand-col">
+          <div class="footer-logo">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <span>Cali Dhuux School</span>
+          </div>
+          <p>Empowering the next generation through innovative learning, disciplined environments, and community engagement since 2005.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="academics.html">Academics</a></li>
+            <li><a href="admissions.html">Admissions Form</a></li>
+            <li><a href="events.html">School Calendar</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Portals</h4>
+          <ul class="footer-links">
+            <li><a href="portal/student.html">Student Portal</a></li>
+            <li><a href="portal/parent.html">Parent Dashboard</a></li>
+            <li><a href="portal/teacher.html">Teacher Login</a></li>
+            <li><a href="portal/admin.html">Admin Area</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col contact-col">
+          <h4>Contact Us</h4>
+          <ul class="contact-info">
+            <li><i class="fa-solid fa-location-dot"></i> 123 Education Ave, Capital City</li>
+            <li><i class="fa-solid fa-phone"></i> +252 61 234 5678</li>
+            <li><i class="fa-solid fa-envelope"></i> info@calidhuux.edu</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Cali Dhuux School. All rights reserved.</p>
+        <div class="legal-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
